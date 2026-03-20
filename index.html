@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aumento Sueldo</title>
+<body class="bg-light">
+
+  <script type="module">
+    import cEmpresa from "./dist/controllers/Cl_cEmpresa.js";
+    new cEmpresa();
+  </script>
+
+  <section id="main" class="container py-5">
+    <div class="card shadow-sm p-4">
+      <h2 class="text-primary">AUMENTO SUELDO</h2>
+      <button class="btn btn-success mb-3" id="main_btNuevoPersonal">Agregar Personal</button>
+      
+      <div id="main_lblDetalle" class="border-start ps-3 mb-3"></div>
+      
+      <div class="alert alert-info">
+        Total registros: <span id="main_lblCantidadPersonal" class="fw-bold">0</span><br>
+        Total adicional a pagar: <strong>$ <span id="main_lblMontoTotal">0</span></strong>
+      </div>
+
+      <div id="main_lblAnalisis" class="p-3 border rounded bg-white mt-3">
+        </div>
+    </div>
+  </section>
+
+  <section id="personal" hidden class="container py-5">
+    <div class="card shadow p-4 mx-auto" style="max-width: 400px;">
+      <h5>Datos del Trabajador</h5>
+      <div class="mb-2">
+        <label class="form-label">Nombre:</label>
+        <input type="text" class="form-control" id="personal_inNombre">
+      </div>
+      <div class="mb-2">
+        <label class="form-label">Tipo:</label>
+        <select id="personal_inTipo" class="form-select">
+          <option value="O">Obrero</option>
+          <option value="A">Administrativo</option>
+        </select>
+      </div>
+      <div class="mb-2">
+        <label class="form-label">Sexo:</label>
+        <select id="personal_inSexo" class="form-select">
+          <option value="V">Varón</option>
+          <option value="H">Hembra</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Sueldo actual:</label>
+        <input type="number" class="form-control" id="personal_inSueldo">
+      </div>
+      <div class="d-flex gap-2">
+        <button id="personal_btCancelar" class="btn btn-secondary w-50">Cancelar</button>
+        <button id="personal_btAceptar" class="btn btn-primary w-50">Aceptar</button>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

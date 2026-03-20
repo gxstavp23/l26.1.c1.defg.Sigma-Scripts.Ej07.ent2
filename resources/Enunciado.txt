@@ -1,0 +1,25 @@
+AUMENTO SUELDO 
+
+En una empresa se asignará un aumento del 20% a todo el personal obrero y un 10% al personal administrativo. La empresa necesita determinar cuánto es el total del monto adicional que deberá pagar en la próxima quincena, además de realizar análisis adicionales sobre el personal.
+
+La aplicación debe permitir la entrada de datos de cada empleado, incluyendo nombre, tipo (obrero o administrativo), sueldo actual y sexo (hembra o varón). Una vez procesados los datos, se deben calcular y mostrar:
+El aumento correspondiente a cada empleado y el monto total adicional que la empresa debe pagar.
+Identificar al empleado con el mayor aumento y al empleado con el menor aumento en términos absolutos.
+Calcular el porcentaje que representa el total de aumentos de los obreros y de los administrativos respecto al monto total adicional.
+Analizar la distribución por sexo (hembras y varones), determinando cuál sexo fue más común y el porcentaje de cada uno respecto al total de empleados.
+
+Al ser consultada por la forma como desean que se presente la salida, la empresa suministra el siguiente formato de ejemplo, asumiendo que Juan (obrero, varón) actualmente gana $100, Ana (obrero, hembra) gana $120, Lin (administrativo, hembra) gana $200, Mary (obrero, hembra) gana $50 y Carlos (administrativo, varón) gana $150:
+
+Juan tiene un aumento de $20
+Ana tiene un aumento de $24
+Lin tiene un aumento de $20
+Mary tiene un aumento de $10
+Carlos tiene un aumento de $15
+
+El total de monto adicional que debe pagar la empresa es de $89
+
+Análisis adicionales:
+- Mayor aumento: Ana con $24
+- Menor aumento: Mary con $10
+- Porcentajes por tipo: Obreros 60.67%, Administrativos 39.33%
+- Comparativa de sexos: Hembras (3), Varones (2), Más común: Hembras, Porcentaje Hembras: 60%, Porcentaje Varones: 40%
